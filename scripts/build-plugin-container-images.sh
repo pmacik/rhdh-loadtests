@@ -95,7 +95,7 @@ for workspace in plugins/backstage-1.42 plugins/backstage-1.45 plugins/backstage
 
   # I kept number small for testing purposes.
   # In the end, we should build 100 images per plugin and workspace.
-  for i in {1..3}; do
+  for i in {1..100}; do
     prepare_source_code "$workspace" "$i"
     build_container_images "$workspace" "$i"
   done
